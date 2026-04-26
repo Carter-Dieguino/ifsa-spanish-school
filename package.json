@@ -1,0 +1,23 @@
+{
+  "name": "ifsa-spanish-school",
+  "version": "1.0.0",
+  "description": "IFSA Spanish Language School 2026 - Dashboard & Learning Platform",
+  "scripts": {
+    "dev": "npx wrangler pages dev . --port 8080",
+    "deploy": "npx wrangler pages deploy . --project-name=ifsa-spanish-school"
+  },
+  "keywords": [
+    "ifsa",
+    "spanish",
+    "language-school"
+  ],
+  "author": "Diego Hernandez Ramos & Camila",
+  "license": "MIT",
+  "main": "index.js",
+  "type": "commonjs",
+  "devDependencies": {
+    "clean-css-cli": "^5.6.3",
+    "html-minifier-terser": "^7.2.0",
+    "javascript-obfuscator": "^5.4.1"
+  }
+}

@@ -1,0 +1,9 @@
+name = "ifsa-spanish-school"
+compatibility_date = "2024-01-01"
+
+# KV Namespace binding - create with:
+# npx wrangler kv:namespace create IFSA_DATA
+# Then replace the id below with the one returned
+[[kv_namespaces]]
+binding = "IFSA_DATA"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
